@@ -323,3 +323,5 @@ SpringBoot 프로젝트를 모두 개발하면 gradle 명령어로 프로젝트�
 
 ## ✨License
 - 본 템플릿의 소유권은 소프트스퀘어드에 있습니다. 본 자료에 대한 상업적 이용 및 무단 복제, 배포 및 변경을 원칙적으로 금지하며 이를 위반할 때에는 형사처벌을 받을 수 있습니다.
+
+<p align="right">[![방문자 수](https://hits.sh/github.com/msk226/2024-Server.svg?label=방문자&color=FF6B6B&labelColor=555555&style=flat-square)](https://hits.sh/github.com/msk226/2024-Server/)</p>
